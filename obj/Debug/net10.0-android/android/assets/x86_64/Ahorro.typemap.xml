@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Ahorro" mvid="f5aac124df9d458eabeda4edde047bbf">
+  <java-to-managed>
+    <entry java-name="crc6405fed7d1a09c6856/MainActivity" managed-name="Ahorro.MainActivity, Ahorro" managed-type-token-id="33554442" />
+    <entry java-name="crc6405fed7d1a09c6856/MainApplication" managed-name="Ahorro.MainApplication, Ahorro" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6405fed7d1a09c6856/MainActivity" managed-name="Ahorro.MainActivity, Ahorro" managed-type-token-id="33554442" />
+    <entry java-name="crc6405fed7d1a09c6856/MainApplication" managed-name="Ahorro.MainApplication, Ahorro" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>

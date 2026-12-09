@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ahorro.MainPage">
+
+    <ScrollView>
+		<VerticalStackLayout
+            Padding="30"
+            Spacing="15">
+			<Label
+                Text="Control de una meta de ahorro"
+                FontSize="30"
+                HorizontalOptions="Center" />
+
+			<Label Text="Meta de ahorro"/>
+			<Entry Placeholder="Ingresa tu meta de ahorro"
+            Keyboard="Numeric"
+            Text="{Binding Meta}"/>
+
+			<Label Text="Ahorro actual"/>
+			<Entry Placeholder="Ingresa tu ahorro actual"
+            Keyboard="Numeric"
+            Text="{Binding AhorroActual}"/>
+
+			<Label Text="Nueva aportación"/>
+			<Entry Placeholder="Ingresa tu nueva aportacion"
+            Keyboard="Numeric"
+            Text="{Binding Nuevaaportacion}"/>
+
+			<Button Text="Calcular Ahorro"
+            Command="{Binding CalcularCommand}"/>
+
+			<Label Text="{Binding Mensaje}"
+            TextColor="Red"
+            HorizontalOptions="Center"/>
+
+			<Label Text="Ahorro:"
+            FontSize="20"/>
+
+			<Label Text="{Binding AhorroDisp}"
+            FontSize="24"
+            HorizontalOptions="Center"/>
+
+			<Label Text="Porcentaje de avance:"
+            FontSize="20"/>
+
+			<Label Text="{Binding MostrarPorcentaje}"
+            FontSize="24"
+            HorizontalOptions="Center"/>
+
+			<Label Text="Categoria:"
+            FontSize="18"/>
+
+			<Label Text="{Binding Categoria}"
+            FontSize="24"
+            HorizontalOptions="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
